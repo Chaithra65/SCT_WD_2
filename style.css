@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:#020617;
+    color:white;
+}
+
+/* Animated Background */
+
+.background-animation{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top left,#0ea5e9,transparent 30%),
+    radial-gradient(circle at bottom right,#9333ea,transparent 30%);
+    animation:moveBg 8s infinite alternate;
+    z-index:-1;
+}
+
+@keyframes moveBg{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.2);
+    }
+
+}
+
+/* Container */
+
+.container{
+    width:450px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 30px rgba(0,0,0,0.4);
+    text-align:center;
+}
+
+/* Heading */
+
+.container h1{
+    margin-bottom:30px;
+    font-size:38px;
+    color:#38bdf8;
+}
+
+/* Time Display */
+
+.time-display{
+    font-size:55px;
+    font-weight:bold;
+    margin-bottom:35px;
+    text-shadow:0 0 15px #38bdf8;
+}
+
+/* Buttons */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+button{
+    padding:14px 22px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    color:white;
+    transition:0.3s;
+    font-weight:600;
+}
+
+#start{
+    background:#22c55e;
+}
+
+#pause{
+    background:#f59e0b;
+}
+
+#reset{
+    background:#ef4444;
+}
+
+#lap{
+    background:#8b5cf6;
+}
+
+button:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 0 15px rgba(255,255,255,0.5);
+}
+
+/* Lap Section */
+
+.laps-container{
+    max-height:220px;
+    overflow-y:auto;
+    text-align:left;
+}
+
+.laps-container h2{
+    margin-bottom:15px;
+    color:#c084fc;
+}
+
+#laps{
+    list-style:none;
+}
+
+#laps li{
+    background:rgba(255,255,255,0.1);
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    display:flex;
+    justify-content:space-between;
+    animation:fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateX(-20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+    .container{
+        width:90%;
+        padding:25px;
+    }
+
+    .time-display{
+        font-size:38px;
+    }
+
+    button{
+        width:100%;
+    }
+
+}

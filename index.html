@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container">
+
+        <h1>⏱ Advanced Stopwatch</h1>
+
+        <div class="time-display">
+
+            <span id="hours">00</span> :
+            <span id="minutes">00</span> :
+            <span id="seconds">00</span> :
+            <span id="milliseconds">00</span>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="start">
+                <i class="fa-solid fa-play"></i>
+                Start
+            </button>
+
+            <button id="pause">
+                <i class="fa-solid fa-pause"></i>
+                Pause
+            </button>
+
+            <button id="reset">
+                <i class="fa-solid fa-rotate-left"></i>
+                Reset
+            </button>
+
+            <button id="lap">
+                <i class="fa-solid fa-flag"></i>
+                Lap
+            </button>
+
+        </div>
+
+        <div class="laps-container">
+
+            <h2>Lap Records</h2>
+
+            <ul id="laps"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
